@@ -1,0 +1,31 @@
+
+# Python 3.12 - RAG Application
+
+# LangChain 0.3 compatible packages
+langchain==0.3.27
+langchain-core==0.3.80
+langchain-community==0.3.27
+langchain-text-splitters==0.3.9
+
+# Hugging Face integrations
+langchain-huggingface==0.2.0
+huggingface-hub==0.36.2
+transformers==4.53.1
+sentence-transformers==5.0.0
+
+# Hugging Face Router / OpenAI compatible API
+langchain-openai==0.3.28
+
+# Vector database
+faiss-cpu==1.11.0
+
+# PDF document loading
+pypdf==5.7.0
+
+# Supporting packages
+python-dotenv==1.1.1
+numpy==2.3.1
+pandas==2.3.1
+pydantic==2.11.7
+requests==2.32.4
+tqdm==4.67.1
